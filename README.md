@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry & AIP](https://palantir.com)**  
-
-  Enterprise data operating system and AI platform binding multi-source data pipelines, semantic Ontologies, operational workflows, and LLM agents with granular role-based security governance.
-
-
-
-- **[Databricks Data Intelligence Platform](https://databricks.com)**  
-
-  Unified cloud lakehouse platform combining Apache Spark, Delta Lake, Photon vectorized compute, Unity Catalog governance, Mosaic AI model training/serving, and AI/BI Genie.
-
-
-
-- **[Snowflake AI Data Cloud](https://snowflake.com)**  
-
-  Fully managed cloud data platform offering elastic multi-cluster virtual warehouses, Snowpark Python/Java compute, Cortex AI/LLM functions, Apache Iceberg support, and clean-room data sharing.
-
-
-
-- **[C3 AI Platform](https://c3.ai)**  
-
-  Model-driven enterprise AI application development suite providing pre-built industry AI applications, unified data integration, feature stores, and predictive analytics.
-
-
-
-- **[Microsoft Fabric](https://microsoft.com)**  
-
-  All-in-one SaaS analytics and AI platform uniting OneLake multi-cloud data storage, Synapse Data Engineering/Warehouse, Real-Time Intelligence, Data Factory, and Power BI.
-
-
-
-- **[Google Cloud Data & AI (BigQuery & Vertex AI)](https://google.com)**  
-
-  Serverless enterprise data warehouse and unified AI platform offering BigQuery Omni multi-cloud analytics, BigLake, and Vertex AI model training, tuning, and agent builder.
-
-
-
-- **[AWS Data & Analytics (Redshift, EMR, Glue & SageMaker)](https://amazon.com)**  
-
-  Comprehensive cloud data and AI ecosystem uniting S3 data lakes, Amazon Redshift, serverless Spark/EMR, Glue data integration, and Amazon SageMaker end-to-end MLOps.
-
-
-
-- **[Dataiku](https://dataiku.com)**  
-
-  Collaborative Everyday AI and data science platform enabling technical and business teams to build visual and code-first data pipelines, AutoML models, and governed LLM workflows.
-
-
-
-- **[Domo](https://domo.com)**  
-
-  Cloud-native Business Intelligence and data experience platform combining ETL data connectors, cloud data warehousing, real-time executive dashboards, and embedded analytics.
-
-
-
-- **[Teradata VantageCloud](https://teradata.com)**  
-
-  Hybrid and multi-cloud enterprise analytics and data platform delivering high-concurrency MPP SQL workloads, ClearScape Analytics in-database ML, and open table format integration.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Cloud Data & AI (BigQuery & Vertex AI)](https://google.com)** | Serverless enterprise data warehouse and unified AI platform offering BigQuery Omni multi-cloud analytics, BigLake, and Vertex AI model training, tuning, and agent builder. | BigQuery on-demand: $6.25/TiB scanned (after free tier); Vertex AI: pay-as-you-go token/node-hour pricing | BigQuery Forever Free: 1 TB/month query processing + 10 GB/month active storage; New GCP accounts: $300 credit for 90 days | ~$3.5T–$3.6T market cap (~$402.8B FY25 revenue) |
+| **[Microsoft Fabric](https://microsoft.com)** | All-in-one SaaS analytics and AI platform uniting OneLake multi-cloud data storage, Synapse Data Engineering/Warehouse, Real-Time Intelligence, Data Factory, and Power BI. | F2 capacity: ~$260–$265/month (2 Capacity Units, pay-as-you-go; pausable) | 60-day free trial (F4/F64 equivalent capacity + 1 TB OneLake storage; excludes Copilot & Private Link) | ~$3.41T market cap (~$331.8B FY26 revenue) |
+| **[AWS Data & Analytics (Redshift, EMR, Glue & SageMaker)](https://amazon.com)** | Comprehensive cloud data and AI ecosystem uniting S3 data lakes, Amazon Redshift, serverless Spark/EMR, Glue data integration, and Amazon SageMaker end-to-end MLOps. | Redshift Provisioned: ~$0.25/hr (Serverless: ~$1.50/hr at 4 RPUs); SageMaker: ~$0.05/hr (`ml.t3.medium`) | Redshift Serverless: $300 credit for 90 days; SageMaker: 2-month free trial (250 hrs/month `ml.t3.medium`) | ~$2.1T–$2.2T market cap (~$716.9B FY25 revenue) |
+| **[Palantir Foundry & AIP](https://palantir.com)** | Enterprise data operating system and AI platform binding multi-source data pipelines, semantic Ontologies, operational workflows, and LLM agents with granular role-based security governance. | Enterprise contracts start at tens of thousands of $/£ per server core/year (G-Cloud benchmarks) | AIP Developer Tier: $0 forever with hard caps on compute-seconds, data integration, and API usage; corporate PoC trials up to 3 months | ~$380B–$500B market cap (~$4.48B FY25 revenue; ~$7.3B+ run-rate) |
+| **[Databricks Data Intelligence Platform](https://databricks.com)** | Unified cloud lakehouse platform combining Apache Spark, Delta Lake, Photon vectorized compute, Unity Catalog governance, Mosaic AI model training/serving, and AI/BI Genie. | $0.07/DBU (AI/Model Serving), $0.15/DBU (Jobs), $0.22/DBU (SQL), $0.40+/DBU (All-Purpose) + cloud VM | Community Edition: $0 forever (shared micro-cluster, restricted capacity); 14-day free trial with DBU credits (cloud VM costs may apply) | $236B private valuation (~$8B+ revenue run-rate) |
+| **[Snowflake AI Data Cloud](https://snowflake.com)** | Fully managed cloud data platform offering elastic multi-cluster virtual warehouses, Snowpark Python/Java compute, Cortex AI/LLM functions, Apache Iceberg support, and clean-room data sharing. | Standard Edition: $2.00/credit (on-demand) + storage from ~$23/TB/month | 30-day free trial with $400 in usage credits (no credit card required; account suspends at 30 days or $400) | ~$100B–$105B market cap (~$4.68B FY26 revenue) |
+| **[Dataiku](https://dataiku.com)** | Collaborative Everyday AI and data science platform enabling technical and business teams to build visual and code-first data pipelines, AutoML models, and governed LLM workflows. | Commercial/Enterprise editions require custom quote (typically scales by user seats and deployment) | Free Edition: $0 forever (local single-user download); Dataiku Cloud: 14-day free trial (up to 5 users, no credit card) | $3.7B private valuation (>$350M ARR) |
+| **[Teradata VantageCloud](https://teradata.com)** | Hybrid and multi-cloud enterprise analytics and data platform delivering high-concurrency MPP SQL workloads, ClearScape Analytics in-database ML, and open table format integration. | VantageCloud Lake: ~$4.80–$6.00/hr; Annual Enterprise plans: ~$4,800–$9,000+/month + $23/TB storage | ClearScape Analytics Experience: $0 forever (~30 GB pre-loaded Vantage sandbox, 70+ demos); 30-day Vantage cloud trial via sales | ~$2.93B market cap (~$1.67B FY26 revenue) |
+| **[C3 AI Platform](https://c3.ai)** | Model-driven enterprise AI application development suite providing pre-built industry AI applications, unified data integration, feature stores, and predictive analytics. | C3 Code: $1,000/month (1,000 C3 Credits); GenAI 3-month pilots: ~$250,000; Enterprise: ~$500,000+ | No public free tier or self-service free trial; entry-level developer access starts at $1,000/month (C3 Code) | ~$750M–$800M market cap (~$250.3M FY26 revenue) |
+| **[Domo](https://domo.com)** | Cloud-native Business Intelligence and data experience platform combining ETL data connectors, cloud data warehousing, real-time executive dashboards, and embedded analytics. | ~$30,000/year starting consumption credit tier (unlimited user seats) | 30-day free trial with full core platform access (data integration, Magic ETL, BI, AI; no credit card required) | ~$145M–$165M market cap (~$318.9M FY26 revenue) |
 
 
 
