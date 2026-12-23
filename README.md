@@ -1,46 +1,40 @@
-# Awesome-Enterprise-Data-AI-Cloud
+![Awesome Enterprise Data & AI Cloud Banner](assets/banner.svg)
 
-## Top Enterprise Data & AI Cloud Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Enterprise Data & AI Cloud
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Open Lakehouse Architectures, Distributed Compute & SQL Engines, Data Orchestration, MLOps & Model Serving, Data Catalogs & Governance, and Enterprise BI*  
-
+**Curated List of Enterprise Data & AI Cloud SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Open Lakehouse Architectures, Distributed Compute & SQL Engines, Data Orchestration, MLOps & LLM Serving, Data Catalogs & Governance, and Enterprise BI.*  
 **Last updated: December 2026**
-
-
 
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Enterprise Data & AI Cloud**. These platforms unify petabyte-scale data engineering, ACID lakehouse table formats, distributed SQL analytics, end-to-end ML/AI lifecycle management, metadata governance, and self-service Business Intelligence—enabling enterprises to build governed data and AI products across multi-cloud and hybrid environments.
 
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
+---
 
-**Examples** include Palantir Foundry & AIP, Databricks Data Intelligence Platform, Snowflake AI Data Cloud, C3 AI, Microsoft Fabric, Google Cloud Data & AI (BigQuery & Vertex AI), AWS Data & Analytics (Redshift, EMR & SageMaker), Dataiku, Domo, and Teradata VantageCloud (the category leaders). 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, open lakehouse formats and catalogs (Apache Iceberg, Delta Lake, Apache Polaris, Unity Catalog OSS), distributed compute and MPP SQL engines (Apache Spark, Ray, Trino, StarRocks, ClickHouse), data orchestration and transformation (Apache Airflow, Dagster, dbt Core), MLOps and LLM serving (MLflow, Kubeflow, vLLM), and governance/BI suites (OpenMetadata, Apache Superset) — ideal for data architects, AI/ML platform engineers, data engineers, and CDOs.
+## 📊 Sector Overview & Market Dynamics
 
+The global **Enterprise Data Management (EDM)** market is estimated at **$135.9B–$137.3B in 2026** (up from ~$123B in 2025, ~11–13% CAGR), while the high-growth **AI Data Management** segment is valued at **$44.9B–$46.8B in 2026** (~22–24% CAGR). The sector is **concentrated (oligopolistic) at the hyperscaler and core lakehouse layer**—where AWS, Microsoft, Google, Databricks, and Snowflake capture the majority of enterprise spend—while remaining **moderately fragmented across specialized tooling** such as orchestration, MLOps, LLM serving, and metadata governance.
 
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,134 +49,121 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[C3 AI Platform](https://c3.ai)** | Model-driven enterprise AI application development suite providing pre-built industry AI applications, unified data integration, feature stores, and predictive analytics. | C3 Code: $1,000/month (1,000 C3 Credits); GenAI 3-month pilots: ~$250,000; Enterprise: ~$500,000+ | No public free tier or self-service free trial; entry-level developer access starts at $1,000/month (C3 Code) | ~$750M–$800M market cap (~$250.3M FY26 revenue) |
 | **[Domo](https://domo.com)** | Cloud-native Business Intelligence and data experience platform combining ETL data connectors, cloud data warehousing, real-time executive dashboards, and embedded analytics. | ~$30,000/year starting consumption credit tier (unlimited user seats) | 30-day free trial with full core platform access (data integration, Magic ETL, BI, AI; no credit card required) | ~$145M–$165M market cap (~$318.9M FY26 revenue) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending):*
 
+- **[LangChain (`langchain-ai/langchain`)](https://github.com/langchain-ai/langchain)** [![GitHub stars](https://img.shields.io/github/stars/langchain-ai/langchain?style=social&color=white)](https://github.com/langchain-ai/langchain/stargazers)  
+  Leading open-source framework for building context-aware, reasoning LLM applications, enterprise RAG pipelines, and multi-agent workflows.
 
-
-- **[Apache Iceberg (`apache/iceberg`)](https://github.com)**  
-
-  Flagship open-source high-performance table format for huge analytic datasets bringing ACID transactions, schema/partition evolution, time travel, and multi-engine interoperability to object storage.
-
-
-
-- **[Delta Lake (`delta-io/delta`)](https://github.com)**  
-
-  Linux Foundation open-source storage framework providing ACID transactions, scalable metadata handling, and unified batch/streaming data processing on top of Apache Parquet.
-
-
-
-- **[Apache Polaris (`apache/polaris`) & Unity Catalog OSS (`unitycatalog/unitycatalog`)](https://github.com)**  
-
-  Open-source, vendor-neutral lakehouse catalogs providing centralized multi-engine governance, RBAC permissions, and Iceberg REST APIs across Spark, Trino, Flink, and DuckDB.
-
-
-
-- **[Apache Spark (`apache/spark`)](https://github.com)**  
-
-  Industry-standard open-source unified analytics engine for large-scale distributed data engineering, SQL, structured streaming, and machine learning across Kubernetes and cloud clusters.
-
-
-
-- **[Ray (`ray-project/ray`)](https://github.com)**  
-
-  Leading open-source unified compute framework for scaling Python and AI workloads—powering distributed data preprocessing (Ray Data), model training, hyperparameter tuning, and serving.
-
-
-
-- **[Trino (`trinodb/trino`)](https://github.com)**  
-
-  High-concurrency distributed MPP SQL query engine engineered for fast interactive analytics across petabyte-scale data lakes and federated relational/NoSQL databases.
-
-
-
-- **[StarRocks (`StarRocks/starrocks`) & ClickHouse (`ClickHouse/ClickHouse`)](https://github.com)**  
-
-  Next-generation open-source vectorized MPP/columnar analytical databases delivering sub-second OLAP queries, real-time ingestion, and lakehouse querying.
-
-
-
-- **[Apache Flink (`apache/flink`)](https://github.com)**  
-
-  Premier open-source stateful stream and batch processing engine delivering low-latency, exactly-once real-time data pipelines and streaming analytics.
-
-
-
-- **[Apache Airflow (`apache/airflow`)](https://github.com)**  
-
-  Ubiquitous open-source platform for programmatically authoring, scheduling, and monitoring complex enterprise data and ML workflows as Python DAGs.
-
-
-
-- **[Dagster (`dagster-io/dagster`)](https://github.com)**  
-
-  Modern, asset-centric open-source data orchestrator designed for building, testing, and observing software-defined data assets, tables, and ML models with built-in data lineage.
-
-
-
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com)**  
-
-  Industry-standard open-source analytics engineering tool enabling teams to transform warehouse and lakehouse data using modular SQL, version control, automated testing, and documentation.
-
-
-
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com)**  
-
-  Leading open-source ELT data integration platform offering 350+ connectors and a low-code Connector Builder to replicate SaaS, API, and database records into cloud data lakes.
-
-
-
-- **[MLflow (`mlflow/mlflow`)](https://github.com)**  
-
-  Comprehensive open-source MLOps and GenAI lifecycle platform for experiment tracking, model registry, prompt engineering, evaluation, and standardized model deployment.
-
-
-
-- **[Kubeflow (`kubeflow/kubeflow`)](https://github.com)**  
-
-  CNCF open-source Cloud-Native AI/ML platform on Kubernetes providing multi-user notebooks, distributed training operators, hyperparameter tuning (Katib), and KServe model serving.
-
-
-
-- **[vLLM (`vllm-project/vllm`)](https://github.com)**  
-
+- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
   High-throughput, memory-efficient open-source LLM and VLM inference serving engine featuring PagedAttention, continuous batching, and OpenAI-compatible APIs.
 
-
-
-- **[OpenMetadata (`open-metadata/OpenMetadata`)](https://github.com)**  
-
-  Unified open-source metadata repository and data governance platform providing end-to-end column-level lineage, data discovery, quality profiling, and collaboration.
-
-
-
-- **[DataHub (`datahub-project/datahub`)](https://github.com)**  
-
-  Extensible, stream-based open-source metadata platform originally created at LinkedIn for enterprise data cataloging, governance, impact analysis, and AI asset discovery.
-
-
-
-- **[Apache Superset (`apache/superset`)](https://github.com)**  
-
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Modern, enterprise-ready open-source Business Intelligence and data exploration platform featuring SQL Lab, semantic layers, RBAC, and rich interactive visualizations.
 
+- **[MinIO (`minio/minio`)](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+  High-performance, Kubernetes-native open-source S3-compatible object storage serving as the foundational storage layer for private and hybrid data lakes.
 
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+  Blazing-fast open-source columnar OLAP database management system built for real-time analytical queries, observability, and petabyte-scale aggregations.
 
-- **[Metabase (`metabase/metabase`)](https://github.com)**  
-
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   User-friendly open-source BI and self-service analytics platform empowering business teams to ask visual questions, build dashboards, and embed analytics without writing SQL.
 
+- **[Apache Airflow (`apache/airflow`)](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
+  Ubiquitous open-source platform for programmatically authoring, scheduling, and monitoring complex enterprise data and ML workflows as Python DAGs.
 
+- **[Apache Spark (`apache/spark`)](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
+  Industry-standard open-source unified analytics engine for large-scale distributed data engineering, SQL, structured streaming, and machine learning across Kubernetes and cloud clusters.
 
-- **[Onyx / Danswer (`onyx-dot-app/onyx`) & Wren AI (`Canner/WrenAI`)](https://github.com)**  
+- **[Ray (`ray-project/ray`)](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+  Leading open-source unified compute framework for scaling Python and AI workloads—powering distributed data preprocessing (Ray Data), model training, hyperparameter tuning, and serving.
 
-  Open-source enterprise AI knowledge assistant and Generative BI (Text-to-SQL) agents connecting unstructured workplace docs and structured data warehouses with permission awareness.
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+  In-process, high-performance analytical SQL database engine with native Parquet, Iceberg, and Delta Lake support for fast local and serverless lakehouse analytics.
 
+- **[Qdrant (`qdrant/qdrant`)](https://github.com/qdrant/qdrant)** [![GitHub stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
+  High-performance open-source vector database and similarity search engine built in Rust for enterprise RAG, semantic search, and multimodal AI.
 
+- **[Onyx / Danswer (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+  Open-source enterprise AI knowledge assistant connecting unstructured workplace documents and apps with permission-aware RAG.
 
-### Additional Strong Open-Source Options
+- **[MLflow (`mlflow/mlflow`)](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+  Comprehensive open-source MLOps and GenAI lifecycle platform for experiment tracking, model registry, prompt engineering, evaluation, and standardized model deployment.
 
+- **[Apache Flink (`apache/flink`)](https://github.com/apache/flink)** [![GitHub stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
+  Premier open-source stateful stream and batch processing engine delivering low-latency, exactly-once real-time data pipelines and streaming analytics.
 
+- **[Prefect (`PrefectHQ/prefect`)](https://github.com/PrefectHQ/prefect)** [![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
+  Modern Python-native workflow orchestration platform for turning data and AI scripts into resilient, observable, event-driven pipelines.
 
-- **[MinIO (`minio/minio`)](https://github.com)** — High-performance, Kubernetes-native open-source S3-compatible object storage serving as the foundational storage layer for private and hybrid data lakes.
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+  Leading open-source ELT data integration platform offering 350+ connectors and a low-code Connector Builder to replicate SaaS, API, and database records into cloud data lakes.
+
+- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
+  Open-source Generative BI (Text-to-SQL) agent connecting structured data warehouses and semantic models to natural language analytics.
+
+- **[Dagster (`dagster-io/dagster`)](https://github.com/dagster-io/dagster)** [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+  Modern, asset-centric open-source data orchestrator designed for building, testing, and observing software-defined data assets, tables, and ML models with built-in data lineage.
+
+- **[Apache Doris (`apache/doris`)](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+  High-performance, real-time MPP analytical database based on columnar storage, delivering sub-second queries for lakehouse analytics and BI.
+
+- **[OpenMetadata (`open-metadata/OpenMetadata`)](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  Unified open-source metadata repository and data governance platform providing end-to-end column-level lineage, data discovery, quality profiling, and collaboration.
+
+- **[Kubeflow (`kubeflow/kubeflow`)](https://github.com/kubeflow/kubeflow)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+  CNCF open-source Cloud-Native AI/ML platform on Kubernetes providing multi-user notebooks, distributed training operators, hyperparameter tuning (Katib), and KServe model serving.
+
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+  Industry-standard open-source analytics engineering tool enabling teams to transform warehouse and lakehouse data using modular SQL, version control, automated testing, and documentation.
+
+- **[Trino (`trinodb/trino`)](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+  High-concurrency distributed MPP SQL query engine engineered for fast interactive analytics across petabyte-scale data lakes and federated relational/NoSQL databases.
+
+- **[DataHub (`datahub-project/datahub`)](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+  Extensible, stream-based open-source metadata platform originally created at LinkedIn for enterprise data cataloging, governance, impact analysis, and AI asset discovery.
+
+- **[StarRocks (`StarRocks/starrocks`)](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+  Next-generation open-source vectorized MPP analytical database delivering sub-second OLAP queries, real-time ingestion, and open lakehouse querying.
+
+- **[Great Expectations (`great-expectations/great_expectations`)](https://github.com/great-expectations/great_expectations)** [![GitHub stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+  Open-source data quality and validation framework enabling teams to profile, test, and document data pipelines across warehouses and lakes.
+
+- **[Apache Iceberg (`apache/iceberg`)](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+  Flagship open-source high-performance table format for huge analytic datasets bringing ACID transactions, schema/partition evolution, time travel, and multi-engine interoperability to object storage.
+
+- **[Delta Lake (`delta-io/delta`)](https://github.com/delta-io/delta)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
+  Linux Foundation open-source storage framework providing ACID transactions, scalable metadata handling, and unified batch/streaming data processing on top of Apache Parquet.
+
+- **[Feast (`feast-dev/feast`)](https://github.com/feast-dev/feast)** [![GitHub stars](https://img.shields.io/github/stars/feast-dev/feast?style=social&color=white)](https://github.com/feast-dev/feast/stargazers)  
+  Open-source feature store for machine learning that manages and serves consistent features for both offline training and low-latency online inference.
+
+- **[Apache Hudi (`apache/hudi`)](https://github.com/apache/hudi)** [![GitHub stars](https://img.shields.io/github/stars/apache/hudi?style=social&color=white)](https://github.com/apache/hudi/stargazers)  
+  Open-source transactional data lake platform bringing stream processing, record-level upserts/deletes, and incremental pipelines to cloud object storage.
+
+- **[Unity Catalog OSS (`unitycatalog/unitycatalog`)](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
+  Open-source universal catalog for data and AI assets providing unified governance, access control, and multimodal interoperability across lakehouse engines.
+
+- **[Apache Polaris (`apache/polaris`)](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
+  Open-source, vendor-neutral Iceberg REST catalog providing centralized multi-engine governance and RBAC permissions across Spark, Trino, Flink, and DuckDB.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Data-AI-Cloud&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Data-AI-Cloud&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Data & AI Cloud**! 🙌  
+If you find this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute your favorite Enterprise Data & AI tools
+- 📢 **Share** it with your data engineering, MLOps, and AI architecture teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and updates!
